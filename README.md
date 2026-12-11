@@ -1,10 +1,10 @@
-# 💼 Portfolio — Khaoula Arab Hammou Ouali
+https://s0.wp.com/mshots/v1/https%3A%2F%2Fkhaoula-arab.fr%2F?w=1200&h=675# 💼 Portfolio — Khaoula Arab Hammou Ouali
 
 **En ligne sur [khaoula-arab.fr](https://khaoula-arab.fr)**
 
 Mon portfolio personnel, codé de A à Z et disponible en **français, anglais et espagnol**.
 
-![Accueil](https://khaoula-arab.fr/IMAGE/apercu_portfolio.png)
+![Accueil](https://s0.wp.com/mshots/v1/https%3A%2F%2Fkhaoula-arab.fr%2F?w=1200&h=675)
 
 ## Contenu
 - Présentation et parcours (BTS SIO SLAM, L3 MIAGE à Paris 1)
